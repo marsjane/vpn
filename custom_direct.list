@@ -19,3 +19,26 @@ SRC-IP-CIDR,10.10.10.30/32
 SRC-IP-CIDR,10.10.10.66/32
 SRC-IP-CIDR,192.168.9.0/24
 SRC-IP-CIDR,100.64.0.0/10
+# 美国签证、移民和政府缴费：走代理会被机房 IP 拦截，直连
+DOMAIN,atlasauth.b2clogin.com
+DOMAIN-SUFFIX,usvisa-info.com
+DOMAIN-SUFFIX,ustraveldocs.com
+DOMAIN-SUFFIX,ceac.state.gov
+DOMAIN-SUFFIX,travel.state.gov
+DOMAIN-SUFFIX,usvisas.state.gov
+DOMAIN-SUFFIX,dvprogram.state.gov
+DOMAIN-SUFFIX,uscis.gov
+DOMAIN-SUFFIX,uscis.dhs.gov
+DOMAIN-SUFFIX,cbp.dhs.gov
+DOMAIN-SUFFIX,ttp.dhs.gov
+DOMAIN-SUFFIX,studyinthestates.dhs.gov
+DOMAIN-SUFFIX,sevp.ice.gov
+DOMAIN-SUFFIX,evus.gov
+DOMAIN-SUFFIX,pay.gov
+DOMAIN-SUFFIX,fmjfee.com
+DOMAIN-SUFFIX,flag.dol.gov
+# 加拿大政府和签证中心（VFS Global）
+DOMAIN-SUFFIX,canada.ca
+DOMAIN-SUFFIX,gc.ca
+DOMAIN-SUFFIX,vfsglobal.com
+DOMAIN-SUFFIX,vfsglobal.ca
