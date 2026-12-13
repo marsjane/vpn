@@ -6,19 +6,15 @@ DOMAIN-KEYWORD,tagxx
 DOMAIN-KEYWORD,test-ipv6
 DOMAIN-SUFFIX,huayouxing.top
 DOMAIN-SUFFIX,aexgzbgp01.00117163.xyz
-IP-CIDR,100.64.0.0/10
-IP-CIDR,64.186.244.11/32
-IP-CIDR,66.6.56.12/32
+IP-CIDR,100.64.0.0/10,no-resolve
+IP-CIDR,64.186.244.11/32,no-resolve
+IP-CIDR,66.6.56.12/32,no-resolve
 DOMAIN-SUFFIX,googleapis.cn
 DOMAIN-SUFFIX,xn--ngstr-ira8j.com
 DOMAIN,services.googleapis.com
 DOMAIN,steamcdn-a.akamaihd.net
 DOMAIN-SUFFIX,cm.steampowered.com
 DOMAIN-SUFFIX,steamserver.net
-SRC-IP-CIDR,10.10.10.30/32
-SRC-IP-CIDR,10.10.10.66/32
-SRC-IP-CIDR,192.168.9.0/24
-SRC-IP-CIDR,100.64.0.0/10
 # 美国签证、移民和政府缴费：走代理会被机房 IP 拦截，直连
 DOMAIN,atlasauth.b2clogin.com
 DOMAIN-SUFFIX,usvisa-info.com
