@@ -16,6 +16,8 @@ DOMAIN,steamcdn-a.akamaihd.net
 DOMAIN-SUFFIX,cm.steampowered.com
 DOMAIN-SUFFIX,steamserver.net
 # 美国签证、移民和政府缴费：走代理会被机房 IP 拦截，直连
+DOMAIN-KEYWORD,atlasauth
+DOMAIN-KEYWORD,atlasportalauthsa
 DOMAIN,atlasauth.b2clogin.com
 DOMAIN-SUFFIX,usvisa-info.com
 DOMAIN-SUFFIX,ustraveldocs.com
